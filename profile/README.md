@@ -12,6 +12,8 @@ Useful tools, small experiments, and projects by **[Jinx](https://github.com/Jin
 - **[PLU Hub](https://github.com/JinxOnPurpose-Labs/plu-hub)**: a produce-code reference for the web and Android. **[Website](https://plus.xanderxx.xyz/)** · **[Issues and limitations](https://github.com/JinxOnPurpose-Labs/plu-hub/issues)**
 - **[Jinx project hub](https://github.com/JinxOnPurpose-Labs/jinx-hub)**: the home for the browser experiments.
 
+- **[Special Boat Team 20](https://github.com/JinxOnPurpose-Labs/sbt20)**: a maritime-themed Arma 3 community website concept. **[Preview](https://sbt20.xanderxx.xyz/)**
+
 For current setup instructions, downloads and known limitations, use each project's README, releases and issue tracker rather than a copied version list here.
 
 ## Working here
